@@ -1,4 +1,4 @@
-#### Different use case of languages in Zinc
+# Different use case of languages in Zinc
 
 `TypeScript` The language used the most in this browser which is used to make functions and the browser works properly.
 
