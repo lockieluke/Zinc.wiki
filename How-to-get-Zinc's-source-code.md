@@ -6,7 +6,7 @@ Woah!  Zinc is such a performant and secure browser but wait...  How can I get i
 
 Required Programs:
 
-- [Git](https://git-scm.com/downloads)(recommended) / [GitHub CLI](https://cli.github.com/
+- [Git](https://git-scm.com/downloads)(recommended) / [GitHub CLI](https://cli.github.com/)
 - [NodeJS](https://nodejs.org/en/)
 - [Yarn](https://yarnpkg.com/)
 
