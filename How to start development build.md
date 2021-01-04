@@ -1,6 +1,6 @@
 # How to start Zinc development build
 
-4. Get source code and install dependencies(Refer to this [wiki page](https://github.com/lockieluke/Zinc/wiki/How-to-get-Zinc's-source-code) to learn more)
+2. Get source code and install dependencies(Refer to this [wiki page](https://github.com/lockieluke/Zinc/wiki/How-to-get-Zinc's-source-code) to learn more)
    
 2. Build OpenJDK with this [guide](https://github.com/lockieluke/Zinc/wiki/Guide-on-building-OpenJDK-for-Zinc-Native) or
    download OpenJDK yourself and put the `lib`, `bin` folders into the newly created `java` folder under the project
