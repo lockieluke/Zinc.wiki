@@ -9,9 +9,10 @@ Zinc Native is a module that helps Zinc to operate performance-intensive tasks a
 #### Build prerequisites
 
 - [OpenJDK 15](https://jdk.java.net/15/)(recommended) installed and is added to PATH
+- [Python](https://www.python.org/)(If you are using method 2) and is added to PATH
 - [NodeJS](https://nodejs.org/en/) (It is required for developing Zinc although it is not used in this guide)
 
-#### How to build
+#### Method 1 - Build manually
 
 1. Navigate to any directory e.g. Desktop
 
@@ -35,3 +36,18 @@ Zinc Native is a module that helps Zinc to operate performance-intensive tasks a
     -lib
    -...
    ```
+
+#### Method 2 - Build automatically(Make sure python is installed, only works on Windows currently)
+
+1. Make sure you have the latest development scripts
+
+   ```shell
+   yarn update-submodules
+   ```
+
+2. Build JDK with prebuilt python script and execute it with a yarn command
+   ```shell
+   yarn jdk-init
+   ```
+   
+3.  Hmm that's it :thinking:?  Err yea, it's that simple.  You should now see a folder named `java` placed in the project directory
